@@ -1,0 +1,403 @@
+<!DOCTYPE html><html lang="en" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar class="astro-bguv2lll"> <head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Player guide | KoroEssentials</title><link rel="canonical" href="https://korosensei4014-commits.github.io/KoroEssentials-docs/players/"/><link rel="sitemap" href="/KoroEssentials-docs/sitemap-index.xml"/><link rel="shortcut icon" href="/KoroEssentials-docs/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v6.4.8"/><meta name="generator" content="Starlight v0.39.3"/><meta property="og:title" content="Player guide"/><meta property="og:type" content="article"/><meta property="og:url" content="https://korosensei4014-commits.github.io/KoroEssentials-docs/players/"/><meta property="og:locale" content="en"/><meta property="og:description" content="How to use KoroEssentials as a player."/><meta property="og:site_name" content="KoroEssentials"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="How to use KoroEssentials as a player."/><script>
+	window.StarlightThemeProvider = (() => {
+		const storedTheme =
+			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
+		const theme =
+			storedTheme ||
+			(window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+		document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+		return {
+			updatePickers(theme = storedTheme || 'auto') {
+				document.querySelectorAll('starlight-theme-select').forEach((picker) => {
+					const select = picker.querySelector('select');
+					if (select) select.value = theme;
+					/** @type {HTMLTemplateElement | null} */
+					const tmpl = document.querySelector(`#theme-icons`);
+					const newIcon = tmpl && tmpl.content.querySelector('.' + theme);
+					if (newIcon) {
+						const oldIcon = picker.querySelector('svg.label-icon');
+						if (oldIcon) {
+							oldIcon.replaceChildren(...newIcon.cloneNode(true).childNodes);
+						}
+					}
+				});
+			},
+		};
+	})();
+</script><template id="theme-icons"><svg aria-hidden="true" class="light astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg aria-hidden="true" class="dark astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg aria-hidden="true" class="auto astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></template><link rel="stylesheet" href="/KoroEssentials-docs/_astro/print.DNXP8c50.css" media="print"><link rel="stylesheet" href="/KoroEssentials-docs/_astro/common.CYhaR367.css"><script type="module" src="/KoroEssentials-docs/_astro/page.B_tncCx8.js"></script></head> <body class="astro-bguv2lll"> <a href="#_top" class="astro-7q3lir66">Skip to content</a> <div class="page sl-flex astro-vrdttmbt"> <header class="header astro-vrdttmbt"><div class="header astro-kmkmnagf"> <div class="title-wrapper sl-flex astro-kmkmnagf"> <a href="/KoroEssentials-docs/" class="site-title sl-flex astro-m46x6ez3">  <span class="astro-m46x6ez3" translate="no"> KoroEssentials </span> </a> </div> <div class="sl-flex print:hidden astro-kmkmnagf"> <site-search class="astro-kmkmnagf astro-v37mnknz" data-translations="{&quot;placeholder&quot;:&quot;Search&quot;}"> <button data-open-modal disabled aria-label="Search" aria-keyshortcuts="Control+K" class="astro-v37mnknz"> <svg aria-hidden="true" class="astro-v37mnknz astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg> <span class="sl-hidden md:sl-block astro-v37mnknz" aria-hidden="true">Search</span> <kbd class="sl-hidden md:sl-flex astro-v37mnknz" style="display: none;"> <kbd class="astro-v37mnknz">Ctrl</kbd><kbd class="astro-v37mnknz">K</kbd> </kbd> </button> <dialog style="padding:0" aria-label="Search" class="astro-v37mnknz"> <div class="dialog-frame sl-flex astro-v37mnknz">  <button data-close-modal class="sl-flex md:sl-hidden astro-v37mnknz"> Cancel </button> <div class="search-container astro-v37mnknz"> <div id="starlight__search" class="astro-v37mnknz"></div> </div> </div> </dialog> </site-search>  <script>
+	(() => {
+		const openBtn = document.querySelector('button[data-open-modal]');
+		const shortcut = openBtn?.querySelector('kbd');
+		if (!openBtn || !(shortcut instanceof HTMLElement)) return;
+		const platformKey = shortcut.querySelector('kbd');
+		if (platformKey && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) {
+			platformKey.textContent = '⌘';
+			openBtn.setAttribute('aria-keyshortcuts', 'Meta+K');
+		}
+		shortcut.style.display = '';
+	})();
+</script> <script type="module" src="/KoroEssentials-docs/_astro/Search.astro_astro_type_script_index_0_lang.D-UqpOuQ.js"></script>  </div> <div class="sl-hidden md:sl-flex print:hidden right-group astro-kmkmnagf"> <div class="sl-flex social-icons astro-kmkmnagf">  </div> <starlight-theme-select>  <label style="--sl-select-width: 6.25em" class="astro-4yphtoen"> <span class="sr-only astro-4yphtoen">Select theme</span> <svg aria-hidden="true" class="icon label-icon astro-4yphtoen astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg> <select autocomplete="off" class="astro-4yphtoen"> <option value="dark" class="astro-4yphtoen">Dark</option><option value="light" class="astro-4yphtoen">Light</option><option value="auto" selected class="astro-4yphtoen">Auto</option> </select> <svg aria-hidden="true" class="icon caret astro-4yphtoen astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg> </label> </starlight-theme-select>  <script>
+	StarlightThemeProvider.updatePickers();
+</script> <script type="module">const r="starlight-theme",o=e=>e==="auto"||e==="dark"||e==="light"?e:"auto",c=()=>o(typeof localStorage<"u"&&localStorage.getItem(r));function n(e){typeof localStorage<"u"&&localStorage.setItem(r,e==="light"||e==="dark"?e:"")}const l=()=>matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";function t(e){StarlightThemeProvider.updatePickers(e),document.documentElement.dataset.theme=e==="auto"?l():e,n(e)}matchMedia("(prefers-color-scheme: light)").addEventListener("change",()=>{c()==="auto"&&t("auto")});class s extends HTMLElement{constructor(){super(),t(c()),this.querySelector("select")?.addEventListener("change",a=>{a.currentTarget instanceof HTMLSelectElement&&t(o(a.currentTarget.value))})}}customElements.define("starlight-theme-select",s);</script> <script type="module">class s extends HTMLElement{constructor(){super();const e=this.querySelector("select");e&&(e.addEventListener("change",t=>{t.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=t.currentTarget.value)}),window.addEventListener("pageshow",t=>{if(!t.persisted)return;const n=e.querySelector("option[selected]")?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}}customElements.define("starlight-lang-select",s);</script> </div> </div></header> <nav class="sidebar print:hidden astro-vrdttmbt" aria-label="Main"> <starlight-menu-button class="print:hidden astro-jif73yzw"> <button aria-expanded="false" aria-label="Menu" aria-controls="starlight__sidebar" class="sl-flex md:sl-hidden astro-jif73yzw"> <svg aria-hidden="true" class="open-menu astro-jif73yzw astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M3 8h18a1 1 0 1 0 0-2H3a1 1 0 0 0 0 2Zm18 8H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Zm0-5H3a1 1 0 0 0 0 2h18a1 1 0 0 0 0-2Z"/></svg> <svg aria-hidden="true" class="close-menu astro-jif73yzw astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="m13.41 12 6.3-6.29a1.004 1.004 0 1 0-1.42-1.42L12 10.59l-6.29-6.3a1.004 1.004 0 0 0-1.42 1.42l6.3 6.29-6.3 6.29a1 1 0 0 0 0 1.42.998.998 0 0 0 1.42 0l6.29-6.3 6.29 6.3a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.42L13.41 12Z"/></svg> </button> </starlight-menu-button> <script type="module">class s extends HTMLElement{constructor(){super(),this.btn=this.querySelector("button"),this.btn.addEventListener("click",()=>this.toggleExpanded());const t=this.closest("nav");t&&t.addEventListener("keyup",e=>this.closeOnEscape(e))}setExpanded(t){this.setAttribute("aria-expanded",String(t)),document.body.toggleAttribute("data-mobile-menu-expanded",t)}toggleExpanded(){this.setExpanded(this.getAttribute("aria-expanded")!=="true")}closeOnEscape(t){t.code==="Escape"&&(this.setExpanded(!1),this.btn.focus())}}customElements.define("starlight-menu-button",s);</script>  <div id="starlight__sidebar" class="sidebar-pane astro-vrdttmbt"> <div class="sidebar-content sl-flex astro-vrdttmbt"> <sl-sidebar-state-persist data-hash="06zqqrl" class="astro-kku4brbg"> <script aria-hidden="true">
+		(() => {
+			try {
+				if (!matchMedia('(min-width: 50em)').matches) return;
+				/** @type {HTMLElement | null} */
+				const target = document.querySelector('sl-sidebar-state-persist');
+				const state = JSON.parse(sessionStorage.getItem('sl-sidebar-state') || '0');
+				if (!target || !state || target.dataset.hash !== state.hash) return;
+				window._starlightScrollRestore = state.scroll;
+				customElements.define(
+					'sl-sidebar-restore',
+					class SidebarRestore extends HTMLElement {
+						connectedCallback() {
+							try {
+								const idx = parseInt(this.dataset.index || '');
+								const details = this.closest('details');
+								if (details && typeof state.open[idx] === 'boolean') details.open = state.open[idx];
+							} catch {}
+						}
+					}
+				);
+			} catch {}
+		})();
+	</script>  <ul class="top-level astro-3ii7xxms"> <li class="astro-3ii7xxms"> <a href="/KoroEssentials-docs/" class="large astro-3ii7xxms"> <span class="astro-3ii7xxms">Home</span>  </a> </li><li class="astro-3ii7xxms"> <a href="/KoroEssentials-docs/players/" aria-current="page" class="large astro-3ii7xxms"> <span class="astro-3ii7xxms">Player guide</span>  </a> </li><li class="astro-3ii7xxms"> <a href="/KoroEssentials-docs/server-owners/" class="large astro-3ii7xxms"> <span class="astro-3ii7xxms">Server owner guide</span>  </a> </li><li class="astro-3ii7xxms"> <a href="/KoroEssentials-docs/developers/" class="large astro-3ii7xxms"> <span class="astro-3ii7xxms">Developer API</span>  </a> </li><li class="astro-3ii7xxms"> <a href="/KoroEssentials-docs/changelog/" class="large astro-3ii7xxms"> <span class="astro-3ii7xxms">Changelog</span>  </a> </li> </ul>  <script aria-hidden="true">
+		(() => {
+			const scroller = document.getElementById('starlight__sidebar');
+			if (!window._starlightScrollRestore || !scroller) return;
+			scroller.scrollTop = window._starlightScrollRestore;
+			delete window._starlightScrollRestore;
+		})();
+	</script> </sl-sidebar-state-persist> <div class="md:sl-hidden"> <div class="mobile-preferences sl-flex astro-wu23bvmt"> <div class="social-icons astro-wu23bvmt">  </div> <starlight-theme-select>  <label style="--sl-select-width: 6.25em" class="astro-4yphtoen"> <span class="sr-only astro-4yphtoen">Select theme</span> <svg aria-hidden="true" class="icon label-icon astro-4yphtoen astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg> <select autocomplete="off" class="astro-4yphtoen"> <option value="dark" class="astro-4yphtoen">Dark</option><option value="light" class="astro-4yphtoen">Light</option><option value="auto" selected class="astro-4yphtoen">Auto</option> </select> <svg aria-hidden="true" class="icon caret astro-4yphtoen astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;"><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg> </label> </starlight-theme-select>  <script>
+	StarlightThemeProvider.updatePickers();
+</script>   </div> </div> </div> </div> </nav> <div class="main-frame astro-vrdttmbt">  <script type="module">const a=document.getElementById("starlight__sidebar"),n=a?.querySelector("sl-sidebar-state-persist"),o="sl-sidebar-state",i=()=>{let t=[];const e=n?.dataset.hash||"";try{const s=sessionStorage.getItem(o),r=JSON.parse(s||"{}");Array.isArray(r.open)&&r.hash===e&&(t=r.open)}catch{}return{hash:e,open:t,scroll:a?.scrollTop||0}},c=t=>{try{sessionStorage.setItem(o,JSON.stringify(t))}catch{}},d=()=>c(i()),l=(t,e)=>{const s=i();s.open[e]=t,c(s)};n?.addEventListener("click",t=>{if(!(t.target instanceof Element))return;const e=t.target.closest("summary")?.closest("details");if(!e)return;const s=e.querySelector("sl-sidebar-restore"),r=parseInt(s?.dataset.index||"");isNaN(r)||l(!e.open,r)});addEventListener("visibilitychange",()=>{document.visibilityState==="hidden"&&d()});addEventListener("pageHide",d);</script> <div class="lg:sl-flex astro-67yu43on"> <aside class="right-sidebar-container print:hidden astro-67yu43on"> <div class="right-sidebar astro-67yu43on"> <div class="lg:sl-hidden astro-pb3aqygn"><mobile-starlight-toc data-min-h="2" data-max-h="3" class="astro-doynk5tl"><nav aria-labelledby="starlight__on-this-page--mobile" class="astro-doynk5tl"><details id="starlight__mobile-toc" class="astro-doynk5tl"><summary id="starlight__on-this-page--mobile" class="sl-flex astro-doynk5tl"><span class="toggle sl-flex astro-doynk5tl">On this page<svg aria-hidden="true" class="caret astro-doynk5tl astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current astro-doynk5tl"></span></summary><div class="dropdown astro-doynk5tl"><ul class="isMobile astro-gnoq344e" style="--depth: 0;"> <li class="astro-gnoq344e" style="--depth: 0;"> <a href="#_top" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Overview</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#homes" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Homes</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#warps" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Warps</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#teleport-requests" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Teleport requests</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#money" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Money</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#spawn" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Spawn</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#back" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Back</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#ping" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Ping</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#seen" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Seen</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#coordinates" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Coordinates</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#selling" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Selling</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#kits" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Kits</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#private-messages" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Private messages</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#reporting-a-player" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Reporting a player</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#afk" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">AFK</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#chat" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Chat</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#handy-commands" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Handy commands</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#staff-and-vip-commands" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Staff and VIP commands</span> </a>  </li> </ul></div></details></nav></mobile-starlight-toc><script type="module" src="/KoroEssentials-docs/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.hwBsy0Mo.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block astro-pb3aqygn"><div class="sl-container astro-pb3aqygn"><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul class="astro-gnoq344e" style="--depth: 0;"> <li class="astro-gnoq344e" style="--depth: 0;"> <a href="#_top" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Overview</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#homes" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Homes</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#warps" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Warps</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#teleport-requests" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Teleport requests</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#money" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Money</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#spawn" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Spawn</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#back" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Back</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#ping" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Ping</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#seen" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Seen</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#coordinates" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Coordinates</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#selling" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Selling</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#kits" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Kits</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#private-messages" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Private messages</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#reporting-a-player" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Reporting a player</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#afk" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">AFK</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#chat" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Chat</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#handy-commands" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Handy commands</span> </a>  </li><li class="astro-gnoq344e" style="--depth: 0;"> <a href="#staff-and-vip-commands" class="astro-gnoq344e" style="--depth: 0;"> <span class="astro-gnoq344e" style="--depth: 0;">Staff and VIP commands</span> </a>  </li> </ul></nav></starlight-toc><script type="module" src="/KoroEssentials-docs/_astro/TableOfContents.astro_astro_type_script_index_0_lang.FuRcXuRY.js"></script></div></div> </div> </aside> <div class="main-pane astro-67yu43on">  <main data-pagefind-body class="astro-bguv2lll" lang="en" dir="ltr">    <div class="content-panel astro-7nkwcw3z"> <div class="sl-container astro-7nkwcw3z"> <h1 id="_top" class="astro-j6tvhyss">Player guide</h1> </div> </div> <div class="content-panel astro-7nkwcw3z"> <div class="sl-container astro-7nkwcw3z"> <div class="sl-markdown-content"> <p>Which commands you can use depends on your server’s permissions. Most feedback appears just above your hotbar
+(the actionbar) instead of in chat.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="homes">Homes</h2><a class="sl-anchor-link" href="#homes"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Homes”</span></a></div>
+<p>Save places you want to come back to.</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">/sethome &#x3C;name></code></td>
+<td>Save a home where you stand (just <code dir="auto">/sethome</code> names it <code dir="auto">home</code>). Using a name you already have moves that home here.</td>
+</tr>
+<tr>
+<td><code dir="auto">/home &#x3C;name></code></td>
+<td>Teleport to that home</td>
+</tr>
+<tr>
+<td><code dir="auto">/home</code> or <code dir="auto">/homes</code></td>
+<td>Open your homes menu: click a home to teleport, or choose <strong>Manage homes</strong> to see a home’s details, change its icon, rename or delete it</td>
+</tr>
+<tr>
+<td><code dir="auto">/delhome &#x3C;name></code></td>
+<td>Delete a home</td>
+</tr>
+<tr>
+<td><code dir="auto">/renamehome &#x3C;old> &#x3C;new></code></td>
+<td>Rename a home</td>
+</tr>
+</tbody>
+</table>
+<p>Names are up to 16 letters, numbers, <code dir="auto">_</code> or <code dir="auto">-</code>. How many homes you can have depends on your rank.</p>
+<p>If the server uses Ore UI (Bedrock-style menus) and you accepted its resource pack, <code dir="auto">/homes</code> looks different: your
+homes are grouped by dimension, A to Z, with their coordinates (5 per page, with Previous / Next when you have
+more). Click a home to teleport;
+<strong>Edit</strong> opens its page, where you can teleport, change its icon, rename it, move it to where you stand (<strong>Move
+here</strong>) or delete it. Each home has one of 12 icons: Home, Farm, Mine, Diamond, Storage, Forest, Fishing, Library,
+Workshop, Explore, Nether and The End.</p>
+<p>Teleports may have a short countdown on the actionbar: stand still, and don’t get hurt, until it finishes.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="warps">Warps</h2><a class="sl-anchor-link" href="#warps"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Warps”</span></a></div>
+<p><code dir="auto">/warp</code> (or <code dir="auto">/warps</code>) opens the server’s warps: click one to teleport there. <code dir="auto">/warp &#x3C;name></code> goes straight there.</p>
+<p>With Ore UI (Bedrock-style menus, after accepting the server’s resource pack) the warps are one A to Z list with
+each warp’s icon and description, 5 per page with Previous / Next when there are more.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="teleport-requests">Teleport requests</h2><a class="sl-anchor-link" href="#teleport-requests"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Teleport requests”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">/tpa &#x3C;player></code></td>
+<td>Ask to teleport to a player. Just <code dir="auto">/tpa</code> lets you pick from a list.</td>
+</tr>
+<tr>
+<td><code dir="auto">/tpahere &#x3C;player></code></td>
+<td>Ask a player to teleport to you</td>
+</tr>
+<tr>
+<td><code dir="auto">/tpaccept</code> / <code dir="auto">/tpdeny</code></td>
+<td>Answer a request. On Java you can also click <strong>[Accept]</strong> or <strong>[Deny]</strong> in chat.</td>
+</tr>
+<tr>
+<td><code dir="auto">/tpacancel</code></td>
+<td>Cancel the request you sent</td>
+</tr>
+<tr>
+<td><code dir="auto">/tptoggle</code></td>
+<td>Stop (or allow again) requests from other players</td>
+</tr>
+<tr>
+<td><code dir="auto">/tpablock &#x3C;player></code></td>
+<td>Quietly ignore one player’s requests (they aren’t told). <code dir="auto">/tpaunblock &#x3C;player></code> or <code dir="auto">/tpablocklist</code> to undo.</td>
+</tr>
+</tbody>
+</table>
+<p>With Ore UI (Bedrock-style menus, after accepting the server’s resource pack) the player picker, your waiting
+requests, each request (Deny / Accept, and Ignore below) and your ignored players open as Ore UI screens, with each
+player’s face. Ignore asks you to confirm first.</p>
+<p>Requests expire after a minute. When you send a request, you’ll see which dimension the other player is in.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="money">Money</h2><a class="sl-anchor-link" href="#money"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Money”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">/balance</code> (or <code dir="auto">/bal</code>, <code dir="auto">/money</code>)</td>
+<td>Show your balance. <code dir="auto">/balance &#x3C;player></code> shows someone else’s.</td>
+</tr>
+<tr>
+<td><code dir="auto">/pay &#x3C;player> &#x3C;amount></code></td>
+<td>Send money. You can type <code dir="auto">1500</code>, <code dir="auto">1,500.50</code> or <code dir="auto">1.5k</code>. Big payments ask you to confirm first.</td>
+</tr>
+<tr>
+<td><code dir="auto">/baltop</code></td>
+<td>See the richest players and your own rank. Click a player to see their profile.</td>
+</tr>
+<tr>
+<td><code dir="auto">/payhistory</code></td>
+<td>See the money you sent and received. Click a payment for details, or to pay someone back.</td>
+</tr>
+<tr>
+<td><code dir="auto">/paymute</code></td>
+<td>Stop (or bring back) the message when someone pays you</td>
+</tr>
+<tr>
+<td><code dir="auto">/paytoggle</code></td>
+<td>Stop (or allow again) other players paying you</td>
+</tr>
+</tbody>
+</table>
+<p>Your server may have other currencies too, each with its own command (for example <code dir="auto">/shards</code>, and <code dir="auto">/shards top</code> for
+its richest players).</p>
+<p>With Ore UI (Bedrock-style menus, after accepting the server’s resource pack) the balance top starts with your own
+row (your balance and how far behind the next player you are), then the richest players, each with their place in
+front of their head: gold, silver and bronze for the top three. The payment history shows your balance with the money in and out over the
+last 7 days and a small bar for each day (green up for money in, red down for money out, today brightest), then your
+payments grouped by day with the amount on the right.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="spawn">Spawn</h2><a class="sl-anchor-link" href="#spawn"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Spawn”</span></a></div>
+<p><code dir="auto">/spawn</code> takes you back to the server’s spawn.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="back">Back</h2><a class="sl-anchor-link" href="#back"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Back”</span></a></div>
+<p><code dir="auto">/back</code> returns you to where you were before your last teleport (if your server gives you this command).</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="ping">Ping</h2><a class="sl-anchor-link" href="#ping"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Ping”</span></a></div>
+<p><code dir="auto">/ping</code> shows your connection latency in milliseconds.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="seen">Seen</h2><a class="sl-anchor-link" href="#seen"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Seen”</span></a></div>
+<p><code dir="auto">/seen &#x3C;player></code> shows when that player was last online.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="coordinates">Coordinates</h2><a class="sl-anchor-link" href="#coordinates"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Coordinates”</span></a></div>
+<p><code dir="auto">/coords</code> shows where you are, for example “You: 120, 64, -300 in the Overworld”. On Java, click the line to copy the
+numbers (to paste them into chat or a waypoint mod). Staff can use <code dir="auto">/coords &#x3C;player></code>.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="selling">Selling</h2><a class="sl-anchor-link" href="#selling"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Selling”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">/sell</code></td>
+<td>Open the sell chest and put items in. When you close it, everything with a price is sold and the rest comes back.</td>
+</tr>
+<tr>
+<td><code dir="auto">/sell hand</code></td>
+<td>Sell the stack in your hand</td>
+</tr>
+<tr>
+<td><code dir="auto">/worth</code></td>
+<td>See what the item in your hand sells for</td>
+</tr>
+<tr>
+<td><code dir="auto">/prices</code></td>
+<td>See what every item sells for (sort by name or price, or search by name)</td>
+</tr>
+<tr>
+<td><code dir="auto">/sellhistory</code></td>
+<td>See your sales from the last 90 days; click one to see what you sold</td>
+</tr>
+</tbody>
+</table>
+<p>With Ore UI (Bedrock-style menus, after accepting the server’s resource pack) the sell history shows your balance with
+what you earned from selling in the last 7 days, a green bar for each day and your best day, then your sales grouped by
+day with the amount on the right. Click a sale to see every item with its total and the price each.</p>
+<p>Items with a price show “Worth: $…” when you hover them. Named, enchanted, damaged or custom items can’t be sold.
+A shulker box sells only if everything inside has a price; you get the empty box back.</p>
+<p>Some items may pay in another currency (for example shards); the worth line and <code dir="auto">/worth</code> show which. On many servers
+prices drop when lots of players sell the same item (”▼ 12%” next to the price) and climb back over time, so selling
+something rare pays more than selling what everyone farms.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="kits">Kits</h2><a class="sl-anchor-link" href="#kits"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Kits”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">/kit</code> or <code dir="auto">/kits</code></td>
+<td>Open the kits menu: each kit shows Claim (ready to claim), the time left, Claimed or Locked</td>
+</tr>
+<tr>
+<td><code dir="auto">/kit &#x3C;name></code></td>
+<td>Claim a kit straight away</td>
+</tr>
+</tbody>
+</table>
+<p>Click a kit to see its cooldown and price, then <strong>Claim</strong> it or <strong>Preview items</strong> to look at the exact items. With
+the server’s resource pack (Ore UI) the kits menu is a Bedrock-style list with a coloured tag after each kit’s name. Some kits can only be claimed once, some cost money, and some need a rank.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="private-messages">Private messages</h2><a class="sl-anchor-link" href="#private-messages"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Private messages”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">/msg &#x3C;player> &#x3C;message></code></td>
+<td>Send a private message (also <code dir="auto">/m</code>)</td>
+</tr>
+<tr>
+<td><code dir="auto">/r &#x3C;message></code></td>
+<td>Reply to the last person you talked with</td>
+</tr>
+<tr>
+<td><code dir="auto">/ignore &#x3C;player></code></td>
+<td>Stop (or start again) getting someone’s private messages. <code dir="auto">/ignore</code> lists who you ignore.</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h2"><h2 id="reporting-a-player">Reporting a player</h2><a class="sl-anchor-link" href="#reporting-a-player"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Reporting a player”</span></a></div>
+<p><code dir="auto">/report &#x3C;player></code> opens a short form: pick what they did and add a note if you like. If the server uses our chat,
+you can also hover over someone’s chat message and click it to report that message. You’ll be told when the staff
+have looked at your report. Please only report real problems: you can send one report a minute.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="afk">AFK</h2><a class="sl-anchor-link" href="#afk"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “AFK”</span></a></div>
+<p><code dir="auto">/afk</code> (or <code dir="auto">/afk &#x3C;reason></code>) tells everyone you’re away. Moving, looking around, chatting or using a command brings you
+back. If you stand still long enough, you turn AFK on your own.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="chat">Chat</h2><a class="sl-anchor-link" href="#chat"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Chat”</span></a></div>
+<p>If the server uses the chat module:</p>
+<ul>
+<li>Type <code dir="auto">[item]</code> to show what you’re holding, <code dir="auto">[inv]</code> or <code dir="auto">[ender]</code> to share your inventory (others click it to look;
+on Bedrock type the <code dir="auto">/chatview</code> number shown), <code dir="auto">[balance]</code>, <code dir="auto">[pos]</code> or <code dir="auto">[ping]</code>.</li>
+<li>Typing someone’s name pings them. <code dir="auto">/chatsettings</code> turns the ping sound or message off for you.</li>
+<li><code dir="auto">:heart:</code>, <code dir="auto">:star:</code>, <code dir="auto">:skull:</code> and more become symbols.</li>
+<li><code dir="auto">/clearchat self</code> clears your own chat.</li>
+<li><code dir="auto">/chatcolor</code> lets you pick a colour and bold, italic or underlined for your messages (locked ones come with ranks).
+With Ore UI it shows a small chat window with your message in your style, then a tile for every colour and gradient.
+The line at the top shows how your messages look right now.</li>
+<li>Swear words and ads are also checked on signs, in books, in anvil names and in item names, if the server’s chat
+filter is on.</li>
+</ul>
+<div class="sl-heading-wrapper level-h2"><h2 id="handy-commands">Handy commands</h2><a class="sl-anchor-link" href="#handy-commands"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Handy commands”</span></a></div>
+<p>Depending on your rank: <code dir="auto">/trash</code> (throw items away), <code dir="auto">/workbench</code>, <code dir="auto">/enderchest</code>, <code dir="auto">/hat</code> (wear the item in your hand),
+<code dir="auto">/near</code> (players close to you) and <code dir="auto">/nick &#x3C;name></code> (<code dir="auto">/nick off</code> to remove it).</p>
+<p>If the server has a sidebar (the board on the right of the screen), <code dir="auto">/sidebar</code> (or <code dir="auto">/sb</code>) hides or shows it for you, and
+it stays that way when you come back.</p>
+<p><code dir="auto">/nametags</code> hides everyone’s nametags from your screen (handy for screenshots) until you leave; type it again to bring
+them back. <code dir="auto">/nametags preview</code> shows your own nametag for a few seconds (press F5 to see it). If the server has chat bubbles on, what you
+say in chat floats above your head for a few seconds.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="staff-and-vip-commands">Staff and VIP commands</h2><a class="sl-anchor-link" href="#staff-and-vip-commands"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentcolor" d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 0 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 1 0-1.42-1.42Zm8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 0 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 1 0 1.42 1.42l3.88-3.89a4.49 4.49 0 0 0 0-6.33ZM8.83 15.17a1 1 0 0 0 1.1.22 1 1 0 0 0 .32-.22l4.92-4.92a1 1 0 0 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42Z"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Staff and VIP commands”</span></a></div>
+<p>Servers often give these to staff or ranks. Each one works on yourself, or on another player if you add their name.</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">/gmc</code>, <code dir="auto">/gms</code>, <code dir="auto">/gmsp</code>, <code dir="auto">/gma</code></td>
+<td>Switch to creative, survival, spectator or adventure mode</td>
+</tr>
+<tr>
+<td><code dir="auto">/heal</code></td>
+<td>Restore health, put out fire and remove harmful effects</td>
+</tr>
+<tr>
+<td><code dir="auto">/feed</code></td>
+<td>Fill your hunger</td>
+</tr>
+<tr>
+<td><code dir="auto">/fly</code></td>
+<td>Turn flight on or off (some worlds may not allow it)</td>
+</tr>
+<tr>
+<td><code dir="auto">/god</code></td>
+<td>Turn damage immunity on or off (switched off when you leave)</td>
+</tr>
+<tr>
+<td><code dir="auto">/sunrise</code>, <code dir="auto">/day</code>, <code dir="auto">/noon</code>, <code dir="auto">/sunset</code>, <code dir="auto">/night</code>, <code dir="auto">/midnight</code></td>
+<td>Set the time in your world (add a world name for another one)</td>
+</tr>
+<tr>
+<td><code dir="auto">/ptime &#x3C;time|reset></code>, <code dir="auto">/pweather &#x3C;clear|rain|reset></code></td>
+<td>Time or weather only you see (resets when you leave)</td>
+</tr>
+<tr>
+<td><code dir="auto">/anvil</code>, <code dir="auto">/grindstone</code>, <code dir="auto">/loom</code>, <code dir="auto">/stonecutter</code>, <code dir="auto">/smithingtable</code>, <code dir="auto">/cartographytable</code></td>
+<td>Open that workstation anywhere</td>
+</tr>
+<tr>
+<td><code dir="auto">/condense</code></td>
+<td>Turn ingots, gems and the like into blocks (<code dir="auto">/condense hand</code> for just the held item)</td>
+</tr>
+<tr>
+<td><code dir="auto">/repair</code></td>
+<td>Repair the item in your hand (<code dir="auto">/repair all</code> for everything)</td>
+</tr>
+<tr>
+<td><code dir="auto">/itemname</code>, <code dir="auto">/itemlore</code></td>
+<td>Rename the item in your hand or edit its lore (alone: open an editor)</td>
+</tr>
+<tr>
+<td><code dir="auto">/rules</code></td>
+<td>Read the server rules</td>
+</tr>
+<tr>
+<td><code dir="auto">/sellsettings</code></td>
+<td>Choose how you’re told what you earned when selling (chat, actionbar, title, sound)</td>
+</tr>
+<tr>
+<td><code dir="auto">/boostersettings</code></td>
+<td>Choose whether you see the booster boss bar, hear its sound and get its chat lines</td>
+</tr>
+<tr>
+<td><code dir="auto">/booster</code></td>
+<td>See the running sell booster (a category, or one item from it, that sells for more for a while)</td>
+</tr>
+<tr>
+<td><code dir="auto">/announcements toggle</code></td>
+<td>Hide or show the automatic announcements</td>
+</tr>
+<tr>
+<td><code dir="auto">/jailtime</code></td>
+<td>How long you’re in jail for (time only counts down while you’re online)</td>
+</tr>
+</tbody>
+</table>
+<p>With Ore UI these settings pages (and <code dir="auto">/chatsettings</code>) show a small game screen with a preview of what each switch does.</p> </div> <footer class="sl-flex astro-3yyafb3n"> <div class="meta sl-flex astro-3yyafb3n">   </div> <div class="pagination-links print:hidden astro-u2l5gyhi" dir="ltr"> <a href="/KoroEssentials-docs/" rel="prev" class="astro-u2l5gyhi"> <svg aria-hidden="true" class="astro-u2l5gyhi astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;"><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg> <span class="astro-u2l5gyhi"> Previous <br class="astro-u2l5gyhi"> <span class="link-title astro-u2l5gyhi">Home</span> </span> </a> <a href="/KoroEssentials-docs/server-owners/" rel="next" class="astro-u2l5gyhi"> <svg aria-hidden="true" class="astro-u2l5gyhi astro-c6vsoqas" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;"><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg> <span class="astro-u2l5gyhi"> Next <br class="astro-u2l5gyhi"> <span class="link-title astro-u2l5gyhi">Server owner guide</span> </span> </a> </div>  </footer> </div> </div>  </main> </div> </div> </div> </div> </body></html>
